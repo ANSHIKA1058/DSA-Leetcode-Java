@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0973-k-closest-points-to-origin) |
+| [0980-unique-paths-iii](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0980-unique-paths-iii) |
 | [0994-rotting-oranges](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/1004-max-consecutive-ones-iii) |
 | [1046-last-stone-weight](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/1046-last-stone-weight) |
@@ -554,6 +555,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0463-island-perimeter) |
+| [0980-unique-paths-iii](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0980-unique-paths-iii) |
 | [0994-rotting-oranges](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0994-rotting-oranges) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1536-minimum-swaps-to-arrange-a-binary-grid](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/1536-minimum-swaps-to-arrange-a-binary-grid) |
@@ -578,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0338-counting-bits) |
+| [0980-unique-paths-iii](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0980-unique-paths-iii) |
 | [1009-complement-of-base-10-integer](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/1009-complement-of-base-10-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -878,6 +881,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0257-binary-tree-paths) |
+| [0980-unique-paths-iii](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0980-unique-paths-iii) |
 | [1079-letter-tile-possibilities](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/1079-letter-tile-possibilities) |
 ## Merge Sort
 |  |
@@ -1140,4 +1144,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Hamiltonian Path
+|  |
+| ------- |
+| [0980-unique-paths-iii](https://github.com/ANSHIKA1058/DSA-Leetcode-Java/tree/master/0980-unique-paths-iii) |
 <!---LeetCode Topics End-->
