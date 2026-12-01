@@ -20,7 +20,7 @@ class Solution {
         inorder(root,k);
         return ans;
     }
-    public void inorder(TreeNode root,int k){
+    public void inorder(TreeNode root, int k ){
         if(root==null){
             return;
         }
